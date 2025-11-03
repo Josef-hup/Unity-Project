@@ -1,8 +1,0 @@
-# Unity generated files
-   echo "Library/" >> .gitignore
-   echo "Temp/" >> .gitignore
-   echo "Obj/" >> .gitignore
-   echo "Build/" >> .gitignore
-   echo "Builds/" >> .gitignore
-   echo "*.apk" >> .gitignore
-   echo "*.unitypackage" >> .gitignore
