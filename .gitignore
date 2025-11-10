@@ -1,0 +1,19 @@
+# Unity generated files
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+*.apk
+*.unitypackage
+
+# User-specific files
+*.csproj
+*.userprefs
+*.pidb
+*.suo
+*.user
+*.sln
+
+# Logs
+*.log
