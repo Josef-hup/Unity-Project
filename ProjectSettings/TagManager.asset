@@ -8,7 +8,10 @@ TagManager:
   - PlayerBullet
   - Enemy
   - EnemyBullet
+<<<<<<< HEAD
   - Shield
+=======
+>>>>>>> 8c98d7486ab2f5264a0333fdb1434280caa162a0
   layers:
   - Default
   - TransparentFX

@@ -2,6 +2,7 @@ using UnityEngine;
 
 public class EnemyBullet : MonoBehaviour
 {
+<<<<<<< HEAD
     public float speed = 5f; // Скорость пули
 
     void Update()
@@ -10,11 +11,20 @@ public class EnemyBullet : MonoBehaviour
         transform.Translate(Vector2.down * speed * Time.deltaTime);
 
         // Удаляем пулю, если она улетела за экран
+=======
+    public float speed = 5f;
+
+    void Update()
+    {
+        transform.position += new Vector3(0, -speed * Time.deltaTime, 0);
+
+>>>>>>> 8c98d7486ab2f5264a0333fdb1434280caa162a0
         if (transform.position.y < -6f)
         {
             Destroy(gameObject);
         }
     }
+<<<<<<< HEAD
 
     void OnTriggerEnter2D(Collider2D collision)
     {
@@ -42,3 +52,6 @@ public class EnemyBullet : MonoBehaviour
         }
     }
 }
+=======
+}
+>>>>>>> 8c98d7486ab2f5264a0333fdb1434280caa162a0
